@@ -1,5 +1,7 @@
 # Differential Equations AI Helper
 
+This repository is used for studying differential equations.
+
 This project aims to help an AI solve differential equations problems. The helper should identify the type of equation, choose an appropriate method, show the steps, and check the resulting solution against the original problem and any initial or boundary conditions.
 
 ## Planned capabilities

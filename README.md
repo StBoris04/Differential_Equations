@@ -4,6 +4,22 @@ This repository is used for studying differential equations.
 
 This project aims to help an AI solve differential equations problems. The helper should identify the type of equation, choose an appropriate method, show the steps, and check the resulting solution against the original problem and any initial or boundary conditions.
 
+## Answer requirements
+
+Every answer must include a detailed, step-by-step explanation of the work. Do
+not provide only a final formula or numerical answer. Each solution should:
+
+1. Define the variables and state their units.
+2. Translate the given information into the appropriate differential equation.
+3. State all initial or boundary conditions.
+4. Identify and explain the solution method being used.
+5. Show the algebra, integration, and application of the conditions in order.
+6. Clearly identify the final answer, including units and any requested
+   rounding.
+7. Verify the result by substitution or another appropriate check.
+8. When relevant, distinguish an unrounded mathematical result from an answer
+   produced using coefficients that a homework system required to be rounded.
+
 ## Planned capabilities
 
 - Read a problem and extract the equation, variables, and conditions.

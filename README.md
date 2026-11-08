@@ -13,9 +13,12 @@ see the [AI method specification](examples/midterm2_fall2026/methods.md).
 Every answer must include a detailed, step-by-step explanation of the work. Do
 not provide only a final formula or numerical answer. Each solution should:
 
-1. Define the variables and state their units.
-2. Translate the given information into the appropriate differential equation.
-3. State all initial or boundary conditions.
+1. Define the variables and state their units; explicitly note when units are
+   not specified rather than inventing them.
+2. State the mathematical problem. For modeling problems, translate the given
+   information into the appropriate differential equation. For transforms or
+   independence questions, state the supplied transform or functions instead.
+3. State all initial or boundary conditions, or note that none are supplied.
 4. Identify and explain the solution method being used.
 5. Show the algebra, integration, and application of the conditions in order.
 6. Clearly identify the final answer, including units and any requested

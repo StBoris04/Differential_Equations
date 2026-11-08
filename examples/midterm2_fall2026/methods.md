@@ -38,13 +38,20 @@ full derivations are in [the worked review](README.md).
 
 ## Procedure: undetermined coefficients
 
-- Match: constant-coefficient linear ODE with polynomial/exponential/sine/cosine
+- Match: second-order constant-coefficient linear ODE with polynomial/exponential/sine/cosine
   forcing or products of these; method requested in B1-B3.
 - Compute homogeneous basis first.
 - Exponential forcing `K*exp(lambda*t)`: trial `A*exp(lambda*t)`.
 - Trigonometric forcing at `omega`: trial `A*cos(omega*t)+B*sin(omega*t)`;
   include both terms even when the forcing has only one.
 - Polynomial degree `n`: include every power from 0 through `n`.
+- Product forcing `exp(alpha*t)*(P_n(t)*cos(beta*t)+Q_m(t)*sin(beta*t))`,
+  `beta>0`: use `exp(alpha*t)*(A_N(t)*cos(beta*t)+B_N(t)*sin(beta*t))`,
+  with both trial polynomials of degree `N=max(n,m)` and independent
+  unknown coefficients. Associated roots are `alpha +/- i*beta`.
+  For `beta=0`, use one polynomial times `exp(alpha*t)`, associated root
+  `alpha`. Pure polynomials have associated root 0. For sums of forcing
+  types, construct and resonance-adjust each distinct trial group separately.
 - Resonance: multiply the complete trial by `t**q`, where `q` is the
   multiplicity of its associated characteristic root; `q=0` if absent.
 - Differentiate trial, substitute, equate coefficients, solve the resulting
@@ -105,7 +112,10 @@ full derivations are in [the worked review](README.md).
 - Convention: unilateral transform; output time domain `t>=0`.
 - Reuse [linearity](../inverse_laplace_linearity.md) and
   [partial fractions](../partial_fractions_inverse_laplace.md).
-- Normalize denominator, factor, and perform polynomial division if improper.
+- Normalize denominator and factor. If improper, perform polynomial division;
+  a nonzero polynomial part requires distributional inverses (Dirac impulses
+  and derivatives), outside this ordinary-function procedure. Flag that case
+  instead of silently discarding the polynomial. All F1-F6 inputs are proper.
 - Distinct linear factors: one constant numerator per factor.
 - Repeated linear factor power `n`: include all powers 1 through `n`.
 - Irreducible quadratic: use a linear numerator when decomposing.

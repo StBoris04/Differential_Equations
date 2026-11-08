@@ -3,6 +3,25 @@
 Add tests here as solver and verification methods are implemented. Each test
 should cover a representative equation or an important edge case.
 
+## Midterm 2 review verification
+
+`verify_midterm2_fall2026.py` verifies all 21 answers in the
+[worked review](../examples/midterm2_fall2026/README.md) with exact symbolic
+residuals, initial values, basis Wronskians, variation-of-parameters equations,
+and forward Laplace transforms. It checks explicitly encoded reference
+formulas, not a general solver or automatic extraction from Markdown.
+
+Run from the repository root in a Python environment with SymPy installed:
+
+```sh
+python3 -m venv /tmp/de-review-checks
+/tmp/de-review-checks/bin/python -m pip install sympy==1.14.0
+/tmp/de-review-checks/bin/python tests/verify_midterm2_fall2026.py
+```
+
+Verified with SymPy 1.14.0: all 21 problem checks passed. Analytic checks and
+domain restrictions are also documented alongside each worked solution.
+
 ## Quiz-derived regression cases
 
 The following cases come from previously completed quizzes. Treat them as

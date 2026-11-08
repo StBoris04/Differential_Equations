@@ -6,6 +6,10 @@ This project aims to help an AI solve differential equations problems. The helpe
 
 ## Answer requirements
 
+These requirements define the human-facing output of an AI-generated solution.
+For AI method selection, procedures, domain constraints, and verification rules,
+see the [AI method specification](examples/midterm2_fall2026/methods.md).
+
 Every answer must include a detailed, step-by-step explanation of the work. Do
 not provide only a final formula or numerical answer. Each solution should:
 
@@ -32,6 +36,10 @@ The project is at the planning stage; no solver has been implemented yet.
 
 ## Project files
 
+- [Fall 2026 Midterm 2 review](examples/midterm2_fall2026/README.md) — all 21
+  problems solved step by step, with original PDF and verification references.
+- [AI method specification](examples/midterm2_fall2026/methods.md) — structured
+  procedures for the review's equation types and inverse transforms.
 - `solver.py` — starting point for equation classification and solution methods.
 - `verify.py` — starting point for checking candidate solutions.
 - `examples/` — problems and worked solutions to guide development.

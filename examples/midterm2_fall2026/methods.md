@@ -109,6 +109,7 @@ full derivations are in [the worked review](README.md).
 
 ## Procedure: inverse Laplace transform
 
+- Canonical lookup: [AI Laplace pairs and properties](../../references/laplace_transforms.md).
 - Convention: unilateral transform; output time domain `t>=0`.
 - Reuse [linearity](../inverse_laplace_linearity.md) and
   [partial fractions](../partial_fractions_inverse_laplace.md).

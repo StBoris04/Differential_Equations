@@ -9,6 +9,8 @@ This project aims to help an AI solve differential equations problems. The helpe
 These requirements define the human-facing output of an AI-generated solution.
 For AI method selection, procedures, domain constraints, and verification rules,
 see the [AI method specification](examples/midterm2_fall2026/methods.md).
+For Laplace problems, use the [AI transform and properties reference](references/laplace_transforms.md)
+for formula lookup, assumptions, matching rules, and verification.
 
 Every answer must include a detailed, step-by-step explanation of the work. Do
 not provide only a final formula or numerical answer. Each solution should:
@@ -39,6 +41,9 @@ The project is at the planning stage; no solver has been implemented yet.
 
 ## Project files
 
+- [Laplace transform reference](references/laplace_transforms.md) — eight
+  transform pairs and nine properties transcribed for AI use, with conditions
+  and a corrected convergence restriction.
 - [Fall 2026 Midterm 2 review](examples/midterm2_fall2026/README.md) — all 21
   problems solved step by step, with original PDF and verification references.
 - [AI method specification](examples/midterm2_fall2026/methods.md) — structured

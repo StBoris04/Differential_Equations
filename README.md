@@ -23,8 +23,15 @@ not provide only a final formula or numerical answer. Each solution should:
 3. State all initial or boundary conditions, or note that none are supplied.
 4. Identify and explain the solution method being used.
 5. Show the algebra, integration, and application of the conditions in order.
-6. Clearly identify the final answer, including units and any requested
-   rounding.
+6. Clearly label each final answer with **THIS IS THE ANSWER:** followed by
+   the answer, including units, applicable domain restrictions, and any
+   requested rounding. Put this label and answer on their own line or in a
+   separate paragraph so they stand out from the derivation. For multipart
+   problems, label each part's answer separately. Use this format:
+
+   **THIS IS THE ANSWER:** [Answer]
+
+   Replace `[Answer]` with the actual result; do not print the placeholder.
 7. Verify the result by substitution or another appropriate check.
 8. When relevant, distinguish an unrounded mathematical result from an answer
    produced using coefficients that a homework system required to be rounded.

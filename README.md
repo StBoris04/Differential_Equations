@@ -9,6 +9,7 @@ This project aims to help an AI solve differential equations problems. The helpe
 These requirements define the human-facing output of an AI-generated solution.
 For AI method selection, procedures, domain constraints, and verification rules,
 see the [AI method specification](examples/midterm2_fall2026/methods.md).
+For Chapter 8 series problems, use the [series and Frobenius reference](references/chapter8/README.md).
 For Laplace problems, use the [AI transform and properties reference](references/laplace_transforms.md)
 for formula lookup, assumptions, matching rules, and verification.
 
@@ -48,6 +49,7 @@ The project is at the planning stage; no solver has been implemented yet.
 
 ## Project files
 
+- [Chapter 8 series and Frobenius reference](references/chapter8/README.md) — course materials, method guidance, and convergence cautions.
 - [Laplace transform reference](references/laplace_transforms.md) — eight
   transform pairs and nine properties transcribed for AI use, with conditions
   and a corrected convergence restriction.
